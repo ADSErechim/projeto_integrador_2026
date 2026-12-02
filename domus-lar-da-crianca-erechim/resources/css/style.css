@@ -1,0 +1,565 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --domus-red-primary: #CD200F;
+    --domus-red-hover: #B71C0C; /* Tom levemente mais escuro para hover */
+    --domus-red-soft: #FFEBEE;
+    /* Verde escurecido de #50AE33 para #3C8326, mesmo matiz: o branco sobre o
+       verde original tinha contraste de 2,8:1, abaixo dos 4,5:1 da WCAG AA. */
+    --domus-green-primary: #3C8326;
+    --domus-green-hover: #316B1F;
+    --domus-bg-main: #E3E6EB; 
+    --domus-card-border: #DEE2E6;
+    --domus-text: #0f1011;
+    --domus-text-secondary: #54595F;
+    --domus-radius: 4px;
+    --domus-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+/* BASE */
+html { min-height: 100%; }
+
+body {
+    background-color: var(--domus-bg-main);
+    color: var(--domus-text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+a { color: var(--domus-red-primary); }
+a:hover { color: var(--domus-red-hover); }
+
+/* BOOTSTRAP OVERRIDES */
+
+/* O cinza padrão do .text-secondary (#6C757D) fica com 3,7:1 sobre o fundo
+   cinza das páginas; o cinza do Domus tem 5,7:1 ali e 7:1 sobre o branco. */
+.text-secondary {
+    color: var(--domus-text-secondary) !important;
+}
+
+/* Botão de contorno colocado direto sobre o fundo cinza da página: o fundo
+   branco devolve ao texto colorido o contraste que ele tem nos cartões. Só
+   em repouso, para não brigar com o preenchimento do hover. */
+.btn-sobre-fundo:not(:hover):not(:focus-visible):not(:active) {
+    background-color: #FFFFFF;
+}
+.btn, .card, .list-group-item, .alert, .badge, .form-control, .form-select, .modal-content {
+    border-radius: var(--domus-radius) !important;
+}
+
+.btn { font-weight: 500; }
+
+.seletor-arquivo:focus-within {
+    outline: 3px solid rgba(13, 110, 253, 0.35);
+    outline-offset: 2px;
+}
+
+.seletor-arquivo-input {
+    cursor: pointer;
+}
+
+/* BOTÕES PERSONALIZADOS */
+.btn-primary {
+    background-color: var(--domus-red-primary) !important;
+    border-color: var(--domus-red-primary) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: var(--domus-red-hover) !important;
+    border-color: var(--domus-red-hover) !important;
+}
+
+.btn-success {
+    background-color: var(--domus-green-primary) !important;
+    border-color: var(--domus-green-primary) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-success:hover, .btn-success:focus, .btn-success:active {
+    background-color: var(--domus-green-hover) !important;
+    border-color: var(--domus-green-hover) !important;
+}
+
+.btn-outline-primary {
+    color: var(--domus-red-primary) !important;
+    border-color: var(--domus-red-primary) !important;
+}
+
+.btn-outline-primary:hover, .btn-outline-primary:focus, .btn-outline-primary:active {
+    background-color: var(--domus-red-primary) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-outline-secondary {
+    color: var(--domus-text-secondary);
+    border-color: #ADB5BD;
+}
+
+.btn-outline-secondary:hover, .btn-outline-secondary:focus, .btn-outline-secondary:active {
+    background-color: #6C757D !important;
+    border-color: #6C757D !important;
+    color: #FFFFFF !important;
+}
+
+/* CARDS */
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--domus-card-border);
+    box-shadow: var(--domus-shadow);
+}
+
+/* FORMULÁRIOS */
+.form-control, .form-select {
+    background-color: #FFFFFF;
+    border-color: #CED4DA;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--domus-red-primary);
+    box-shadow: 0 0 0 0.15rem rgba(205, 32, 15, 0.12);
+}
+
+.rich-text-field .ql-toolbar.ql-snow,
+.rich-text-field .ql-container.ql-snow {
+    border-color: #CED4DA;
+    background-color: #FFFFFF;
+}
+
+.rich-text-field .ql-toolbar.ql-snow {
+    border-radius: var(--domus-radius) var(--domus-radius) 0 0;
+}
+
+.rich-text-field .ql-container.ql-snow {
+    border-radius: 0 0 var(--domus-radius) var(--domus-radius);
+    color: #1a1a1a;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 9pt;
+}
+
+.rich-text-field .ql-editor {
+    line-height: 1.35;
+    overflow-y: auto;
+}
+
+.rich-text-field .ql-editor p {
+    margin-bottom: 0.45rem;
+}
+
+.rich-text-field .ql-toolbar button.ql-undo,
+.rich-text-field .ql-toolbar button.ql-redo {
+    width: auto;
+    padding: 3px 6px;
+}
+
+.rich-text-field .ql-container.ql-snow:focus-within {
+    border-color: var(--domus-red-primary);
+    box-shadow: 0 0 0 0.15rem rgba(205, 32, 15, 0.12);
+}
+
+.rich-text-field.is-invalid .ql-toolbar.ql-snow,
+.rich-text-field.is-invalid .ql-container.ql-snow,
+.rich-text-field .ql-container.ql-snow.is-invalid {
+    border-color: #dc3545;
+}
+
+.rich-text-preview {
+    min-height: 7rem;
+    height: auto;
+    overflow-wrap: anywhere;
+}
+
+.rich-text-preview p:last-child {
+    margin-bottom: 0;
+}
+
+.rich-text-editor {
+    display: none;
+}
+
+.rich-text-enhanced .rich-text-editor {
+    display: block;
+}
+
+.rich-text-enhanced .rich-text-source-fallback {
+    display: none !important;
+}
+
+.form-check-input:checked, .form-check-input[type="radio"]:checked {
+    background-color: var(--domus-red-primary);
+    border-color: var(--domus-red-primary);
+}
+
+.form-check-input:focus {
+    border-color: var(--domus-red-primary);
+    box-shadow: 0 0 0 0.15rem rgba(205, 32, 15, 0.12);
+}
+
+.form-label {
+    color: var(--domus-text-secondary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Em rem, e não em px: acompanha o tamanho de fonte escolhido no menu de
+   acessibilidade. 0.85rem equivale a 13,6px no tamanho padrão. */
+::placeholder {
+    font-size: 0.85rem;
+}
+
+/* ABAS */
+.nav-tabs {
+    border-bottom: 1px solid var(--domus-card-border);
+}
+
+.nav-tabs .nav-link {
+    color: var(--domus-text-secondary);
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-bottom: 3px solid transparent;
+    border-radius: 0 !important;
+    padding: 0.75rem 1rem;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--domus-red-primary);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--domus-red-primary) !important;
+    background-color: transparent !important;
+    border-color: transparent transparent var(--domus-red-primary) !important;
+}
+
+/* COMPONENTES EXCLUSIVOS DO DOMUS */
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    background-color: #E0E0E0;
+    color: #424242;
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+}
+
+/* MENU LATERAL */
+.domus-menu .list-group-item {
+    border: none;
+    color: #424242;
+    padding: 12px 20px;
+    font-weight: 500;
+}
+
+.domus-menu .list-group-item:hover {
+    background-color: #F8F9FA;
+    color: var(--domus-red-primary);
+}
+
+.domus-menu .list-group-item.active {
+    background-color: var(--domus-red-soft) !important;
+    color: var(--domus-red-primary) !important;
+    font-weight: 600;
+}
+
+.menu-divider {
+    font-size: 0.7rem;
+    font-weight: bold;
+    /* #9E9E9E tinha 2,7:1 sobre o branco; #6C757D tem 4,7:1 (WCAG AA). */
+    color: #6C757D;
+    padding: 16px 20px 6px;
+}
+
+/* TABELAS */
+.table { color: var(--domus-text); }
+.table thead th { font-weight: 600; color: var(--domus-text); }
+.table-hover tbody tr:hover { background-color: var(--domus-red-soft); }
+.table .form-check-input { cursor: pointer; }
+
+/* MENU LATERAL FIXO */
+.wrapper-layout {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    min-height: calc(100vh - 65px);
+}
+
+/* O menu abre e fecha pelo Collapse do Bootstrap em modo horizontal
+   (.collapse-horizontal no <nav>): durante a animação o Bootstrap aplica a
+   classe .collapsing e anima a largura entre 0 e a largura natural.
+   Antes, este arquivo animava a largura enquanto o Bootstrap animava a altura,
+   e o menu encolhia na vertical antes de sumir de lado. */
+#menuSidebar {
+    width: 260px;
+    min-width: 260px;
+}
+
+/* Na animação, a largura mínima precisa sair do caminho para o menu poder
+   encolher; o conteúdo mantém os 260px e é recortado, para o texto não
+   quebrar linha a cada quadro. */
+#menuSidebar.collapsing {
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Largura do menu menos a borda direita: com os 260px inteiros, o conteúdo
+   cobria a borda e a separação entre menu e página sumia. A espessura da
+   borda é variável porque o alto contraste a engrossa. */
+#menuSidebar {
+    --menu-borda: 1px;
+    border-right-width: var(--menu-borda) !important;
+}
+
+#menuSidebar .domus-menu {
+    width: calc(260px - var(--menu-borda));
+}
+
+/* Fechado: fica no fluxo com largura zero, em vez do display:none padrão,
+   para o conteúdo ao lado ocupar o espaço sem pular. */
+#menuSidebar.collapse:not(.show) {
+    display: block;
+    width: 0;
+    min-width: 0;
+    overflow: hidden;
+    visibility: hidden;
+}
+
+/* Quem pede menos movimento no sistema não vê a animação (WCAG 2.3.3). */
+@media (prefers-reduced-motion: reduce) {
+    #menuSidebar.collapsing {
+        transition: none;
+    }
+}
+
+.content-layout {
+    width: 100%;
+    min-width: 0;
+}
+
+/* EQUIPE CADASTRADA (cadastro de colaboradores)
+   A lista rola dentro do próprio painel em vez de esticar a página. Lado a
+   lado com o formulário (xl+), o painel acompanha a altura dele: com
+   flex-basis 0 a lista não empurra a linha para baixo, só ocupa o que sobra.
+   Empilhado, limita-se a uma fração da tela. */
+.painel-equipe {
+    display: flex;
+    flex-direction: column;
+}
+
+.painel-equipe .lista-equipe {
+    max-height: 60vh;
+    overflow-y: auto;
+    /* Sem isto, o navegador liga também a rolagem lateral quando um botão
+       passa alguns pixels da borda. */
+    overflow-x: hidden;
+}
+
+@media (min-width: 1200px) {
+    .painel-equipe .lista-equipe {
+        flex: 1 1 0;
+        min-height: 18rem;
+        max-height: none;
+    }
+}
+
+/* Números de passo da página inicial ("01", "02"...). São decoração, bem
+   apagados de propósito; desenhados pelo CSS, ficam fora do texto da página,
+   e a exigência de contraste não se aplica (WCAG 1.4.3, decoração pura). */
+.numero-decorativo::before {
+    content: attr(data-numero);
+}
+
+/* ACESSIBILIDADE ---------------------------------------------------------
+   Preferências do menu de acessibilidade (partials/acessibilidade). Os
+   atributos ficam no <html> e são aplicados por partials/acessibilidade-inicial
+   antes da primeira pintura, para a página não piscar no padrão. */
+
+/* Tamanho da fonte. O Bootstrap e este arquivo medem em rem, então mudar o
+   tamanho da raiz escala texto, campos, botões e espaçamentos juntos. */
+html[data-fonte="grande"] { font-size: 112.5%; }
+html[data-fonte="maior"]  { font-size: 125%; }
+html[data-fonte="maxima"] { font-size: 150%; }
+
+/* As colunas do Bootstrap seguem a largura da tela, não a fonte: com texto
+   grande, campos estreitos cortavam o conteúdo ("dd/mm/aaaa" virava "dd/mr").
+   Nos dois tamanhos maiores, cada coluna ganha uma largura mínima em rem, e a
+   linha quebra quando elas não cabem lado a lado (WCAG 1.4.4). O min() evita
+   que a coluna passe da largura do próprio contêiner. */
+html[data-fonte="maior"] .row > [class*="col-"],
+html[data-fonte="maxima"] .row > [class*="col-"] {
+    min-width: min(11rem, 100%);
+}
+
+/* Botão flutuante nas telas sem cabeçalho (login, troca de senha). */
+.acessibilidade-flutuante {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1030;
+}
+
+/* Foco sempre visível, em qualquer modo: quem navega pelo teclado precisa
+   saber onde está. O anel padrão do Bootstrap é sutil demais sobre o cinza. */
+:focus-visible {
+    outline: 3px solid #0B57D0;
+    outline-offset: 2px;
+}
+
+/* Alto contraste: fundo preto, texto branco e destaques em amarelo, o padrão
+   dos portais do governo federal. Em vez de sobrescrever componente por
+   componente — o sistema usa dezenas de utilitários de cor do Bootstrap —,
+   todo elemento vira preto com texto e borda brancos, e só os destaques
+   (links, item ativo, botões, campos marcados) ganham o amarelo.
+   Contraste: branco e amarelo sobre preto passam de 19:1 (WCAG AAA pede 7:1). */
+/* Seletor genérico de propósito simples ("body *"): as exceções abaixo, como
+   "body a", precisam ser mais específicas que ele para valer. Um ":not()"
+   aqui somaria especificidade e apagaria o amarelo dos links. */
+html[data-contraste="alto"] body,
+html[data-contraste="alto"] body * {
+    background-color: #000 !important;
+    color: #FFF !important;
+    border-color: #FFF !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+html[data-contraste="alto"] ::placeholder {
+    color: #CCC !important;
+    opacity: 1;
+}
+
+/* Cartões e modais: no modo normal, o que os separa do fundo é a sombra e a
+   diferença de cinza, e as duas somem aqui. Muitos usam .border-0 (borda com
+   !important), então a borda precisa ser imposta com seletor mais
+   específico. */
+html[data-contraste="alto"] .card,
+html[data-contraste="alto"] .modal-content {
+    border: 1px solid #FFF !important;
+}
+
+html[data-contraste="alto"] body a,
+html[data-contraste="alto"] body a *,
+html[data-contraste="alto"] .text-primary,
+html[data-contraste="alto"] .text-danger,
+html[data-contraste="alto"] .menu-divider,
+html[data-contraste="alto"] .nav-tabs .nav-link.active,
+html[data-contraste="alto"] .domus-menu .list-group-item.active,
+html[data-contraste="alto"] .badge.bg-danger {
+    color: #FF0 !important;
+}
+
+html[data-contraste="alto"] body a {
+    text-decoration: underline !important;
+}
+
+/* Itens de menu e abas não precisam de sublinhado: já são áreas de clique. */
+html[data-contraste="alto"] .domus-menu a,
+html[data-contraste="alto"] .nav-link,
+html[data-contraste="alto"] .dropdown-item {
+    text-decoration: none !important;
+}
+
+/* O item ativo do menu tem fundo rosa com !important nas regras do Domus,
+   mais específicas que a regra geral acima; precisa ser desfeito aqui. */
+html[data-contraste="alto"] .domus-menu .list-group-item.active {
+    background-color: #000 !important;
+    border-left: 4px solid #FF0 !important;
+}
+
+/* Abas (etapas da ficha e do egresso). A regra geral pintaria de branco as
+   bordas transparentes das abas, que virariam caixas, e a aba ativa manteria
+   a borda vermelha do modo normal, também com !important. Aqui: abas sem caixa
+   e a ativa marcada por um traço amarelo embaixo, como no modo normal. */
+html[data-contraste="alto"] .nav-tabs .nav-link {
+    border-color: transparent !important;
+}
+
+html[data-contraste="alto"] .nav-tabs .nav-link.active {
+    background-color: #000 !important;
+    border-color: transparent transparent #FF0 !important;
+    border-bottom-width: 4px !important;
+}
+
+/* Separação entre menu lateral, cabeçalho e conteúdo. Com tudo preto, a
+   borda de 1px quase não aparece. */
+html[data-contraste="alto"] #menuSidebar {
+    --menu-borda: 3px;
+}
+
+html[data-contraste="alto"] header.navbar {
+    border-bottom-width: 3px !important;
+}
+
+/* Fechado, o menu não deve deixar a borda grossa como um traço solto. */
+html[data-contraste="alto"] #menuSidebar.collapse:not(.show) {
+    border-right-width: 0 !important;
+}
+
+html[data-contraste="alto"] body .btn {
+    color: #FF0 !important;
+    border: 2px solid #FF0 !important;
+}
+
+html[data-contraste="alto"] body .btn:hover,
+html[data-contraste="alto"] body .btn:focus-visible,
+html[data-contraste="alto"] body .btn-check:checked + .btn,
+html[data-contraste="alto"] body .dropdown-item:hover,
+html[data-contraste="alto"] body .list-group-item-action:hover,
+html[data-contraste="alto"] body .table-hover tbody tr:hover > * {
+    background-color: #FF0 !important;
+    color: #000 !important;
+}
+
+html[data-contraste="alto"] body .btn:hover *,
+html[data-contraste="alto"] body .btn-check:checked + .btn *,
+html[data-contraste="alto"] body .list-group-item-action:hover * {
+    color: #000 !important;
+    background-color: transparent !important;
+}
+
+/* Caixas marcadas: amarelo com marca preta, que o ícone branco do Bootstrap
+   deixaria ilegível. */
+html[data-contraste="alto"] body .form-check-input:checked {
+    background-color: #FF0 !important;
+    border-color: #FF0 !important;
+    --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html[data-contraste="alto"] body .form-switch .form-check-input:checked {
+    --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23000'/%3e%3c/svg%3e");
+}
+
+html[data-contraste="alto"] body .form-switch .form-check-input:not(:checked) {
+    --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+}
+
+/* Botão de fechar (X) dos modais: o ícone do Bootstrap é uma imagem preta.
+   Um filtro de inversão inverteria também o fundo preto que a regra geral
+   dá a todo elemento, e o botão viraria um quadrado branco. Aqui o próprio ícone é
+   trocado por um X amarelo, como os demais botões deste modo. */
+html[data-contraste="alto"] .btn-close {
+    --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23FF0'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e");
+    filter: none;
+    opacity: 1;
+}
+
+/* Editor de texto rico (Quill): os ícones da barra são traços SVG. */
+html[data-contraste="alto"] .ql-snow .ql-stroke { stroke: #FFF !important; }
+html[data-contraste="alto"] .ql-snow .ql-fill { fill: #FFF !important; }
+
+html[data-contraste="alto"] :focus-visible {
+    outline-color: #FF0;
+}
+
+html[data-contraste="alto"] .modal-backdrop.show {
+    opacity: 0.85;
+}
