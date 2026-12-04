@@ -1,0 +1,666 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+    width="919px" height="616px" viewBox="-0.5 -0.5 919 616"
+    animation="{&quot;meta&quot;:{&quot;version&quot;:20230504,&quot;patch&quot;:1},&quot;page&quot;:{&quot;animationInfo&quot;:{}},&quot;infos&quot;:[{&quot;cell&quot;:{&quot;id&quot;:&quot;0&quot;,&quot;parentId&quot;:null,&quot;childrenIds&quot;:[&quot;1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;1&quot;,&quot;parentId&quot;:&quot;0&quot;,&quot;childrenIds&quot;:[&quot;ym1ioS58o4zmYZKWeRd3-5&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:[&quot;ym1ioS58o4zmYZKWeRd3-6&quot;,&quot;ym1ioS58o4zmYZKWeRd3-7&quot;,&quot;ym1ioS58o4zmYZKWeRd3-13&quot;,&quot;ym1ioS58o4zmYZKWeRd3-19&quot;,&quot;ym1ioS58o4zmYZKWeRd3-25&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-4&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-6&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-21&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-23&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-24&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-26&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-28&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-31&quot;,&quot;nPqWRSKcUaoksCkZmdlJ-1&quot;,&quot;5TFIo44op6c3T1PkcAuO-2&quot;,&quot;zfAq1GAh7nGr_8d4_qAh-1&quot;,&quot;CcX9dhJumlot2E9oMicI-3&quot;,&quot;PdXkJB2Y-hg73KGCM4EL-1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Frame&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Frame\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-6&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionActor&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Actor\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-7&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;WXK0z7zFwZEZ3JJBiWFg-5&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionLifeLine&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Lifeline\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-5&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-7&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Activation&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-13&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;sZj91pn6IifZyU45jr3i-2&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionLifeLine&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Lifeline\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;sZj91pn6IifZyU45jr3i-2&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-13&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Activation&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-19&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;WXK0z7zFwZEZ3JJBiWFg-7&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionLifeLine&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Lifeline\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-7&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-19&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Activation&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;ym1ioS58o4zmYZKWeRd3-25&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;sZj91pn6IifZyU45jr3i-3&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionLifeLine&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Lifeline\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;sZj91pn6IifZyU45jr3i-3&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-25&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Activation&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-4&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;WXK0z7zFwZEZ3JJBiWFg-8&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-8&quot;,&quot;parentId&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-4&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;paletteTabs\&quot;:[\&quot;palette-tab-text\&quot;]}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-6&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;WXK0z7zFwZEZ3JJBiWFg-9&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-9&quot;,&quot;parentId&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-6&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;paletteTabs\&quot;:[\&quot;palette-tab-text\&quot;]}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-21&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-23&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-24&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-26&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-28&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;WXK0z7zFwZEZ3JJBiWFg-29&quot;,&quot;WXK0z7zFwZEZ3JJBiWFg-30&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;CombinedFragment&quot;,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;libraryId\&quot;:\&quot;sequence\&quot;,\&quot;libraryTitle\&quot;:\&quot;Sequence\&quot;,\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;AltCombinedFragment\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-29&quot;,&quot;parentId&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-28&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionOperand&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-30&quot;,&quot;parentId&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-28&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;InteractionOperand&quot;,&quot;origin&quot;:null,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;WXK0z7zFwZEZ3JJBiWFg-31&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;nPqWRSKcUaoksCkZmdlJ-1&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;5TFIo44op6c3T1PkcAuO-1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;5TFIo44op6c3T1PkcAuO-1&quot;,&quot;parentId&quot;:&quot;nPqWRSKcUaoksCkZmdlJ-1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;paletteTabs\&quot;:[\&quot;palette-tab-text\&quot;]}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;5TFIo44op6c3T1PkcAuO-2&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;zfAq1GAh7nGr_8d4_qAh-1&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;CcX9dhJumlot2E9oMicI-1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;Message\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;CcX9dhJumlot2E9oMicI-1&quot;,&quot;parentId&quot;:&quot;zfAq1GAh7nGr_8d4_qAh-1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;paletteTabs\&quot;:[\&quot;palette-tab-text\&quot;]}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;CcX9dhJumlot2E9oMicI-3&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;PdXkJB2Y-hg73KGCM4EL-1&quot;,&quot;parentId&quot;:&quot;ym1ioS58o4zmYZKWeRd3-5&quot;,&quot;childrenIds&quot;:[&quot;x7nqvOUQW8157rUNx-Xt-1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;Message&quot;,&quot;origin&quot;:&quot;{\&quot;paletteLoadId\&quot;:\&quot;SequenceDiagram\&quot;,\&quot;paletteUiId\&quot;:\&quot;sequence\&quot;,\&quot;paletteItemUiId\&quot;:\&quot;ReplyMessage\&quot;}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;x7nqvOUQW8157rUNx-Xt-1&quot;,&quot;parentId&quot;:&quot;PdXkJB2Y-hg73KGCM4EL-1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;origin&quot;:&quot;{\&quot;product\&quot;:\&quot;diagram\&quot;,\&quot;paletteTabs\&quot;:[\&quot;palette-tab-text\&quot;]}&quot;,&quot;fromLibraryId&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;textCell&quot;:false,&quot;calloutCell&quot;:false,&quot;imageShape&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null}],&quot;pageMeta&quot;:{&quot;audios&quot;:[],&quot;videos&quot;:[],&quot;assets&quot;:[],&quot;video_duration&quot;:1,&quot;page_width&quot;:1100,&quot;page_height&quot;:850,&quot;page_hash&quot;:&quot;9821d49a-a866-4e31-8e22-9e395a787ee8&quot;}}"
+    threedanimation="{&quot;pageSize&quot;:{&quot;x&quot;:0,&quot;y&quot;:0,&quot;width&quot;:1100,&quot;height&quot;:850},&quot;characters&quot;:[],&quot;assetIdInfoMap&quot;:{}}"
+    style="background-color: rgb(255, 255, 255);">
+    <defs>
+        <style type="text/css">ul { margin-top: 0px; margin-bottom: 10px; }
+ol { margin-top: 0px; margin-bottom: 10px; }
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 { margin-bottom: .5rem; font-weight: 500; line-height: 1.2; }
+h1, h2, h3, h4, h5, h6 { margin-top: 0; margin-bottom: .5rem; }
+.h1, h1 { font-size: 2.5rem; }
+h2 { font-size: 1.5em; font-weight: bold; }
+h3 { font-size: 1.17em; font-weight: bold; }
+.h4, h4 { font-size: 1.5rem; }
+.h5, h5 { font-size: 1.25rem; }
+.h6, h6 { font-size: 1rem; }
+p { margin-top: 0; margin-bottom: 1rem; }
+a { color: #007bff; }
+</style>
+        <style type="text/css">@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap");
+</style>
+    </defs>
+    <g>
+        <g shape-node="">
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-5" x="0" y="0" width="918" height="615" fill="none"
+                stroke="#d9d9d9" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-5" x="0" y="0" width="918" height="615" fill="none"
+                stroke="#d9d9d9" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-5" d="M 102 0 L 102 9 L 96 17 L 0 17 L 0 0 Z"
+                fill="none" stroke="#d9d9d9" stroke-miterlimit="10" pointer-events="all"></path>
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-5" fill="#000000" font-family="Helvetica"
+                font-weight="bold" text-anchor="end" font-size="12px">
+                <text cell-id="ym1ioS58o4zmYZKWeRd3-5" x="16.5" y="11.5">sd</text>
+            </g>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-5" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-5">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-5"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 914px; height: 1px; padding-top: 1px; margin-left: 20px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">Inserir
+                                    Veículo</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="9NxApEWAikAECABP" d="M20,13.6 h76.046875"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#9NxApEWAikAECABP">
+                                <tspan xml:space="preserve">Inserir Veículo</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <ellipse cell-id="ym1ioS58o4zmYZKWeRd3-6" cx="61" cy="45" rx="5" ry="5"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></ellipse>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-6" x="57" y="108" width="8" height="491"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-6" x="31" y="40" width="60" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <ellipse cell-id="ym1ioS58o4zmYZKWeRd3-6" cx="61" cy="45" rx="5" ry="5"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></ellipse>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-6" x="57" y="108" width="8" height="491"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-6" d="M 61 50 L 61 65" fill="none" stroke="#000000"
+                stroke-miterlimit="10" pointer-events="all"></path>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-6" d="M 61 65 L 52 76" fill="none" stroke="#000000"
+                stroke-miterlimit="10" pointer-events="all"></path>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-6" d="M 61 65 L 70 76" fill="none" stroke="#000000"
+                stroke-miterlimit="10" pointer-events="all"></path>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-6" d="M 52 56 L 70 56" fill="none" stroke="#000000"
+                stroke-miterlimit="10" pointer-events="all"></path>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-6" x="31" y="40" width="60" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-6" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-6">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-6"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 76px; margin-left: 32px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">Usuário
+                                    (Proprietário)</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="zNxApEWAikAECABQ" d="M26,88.6 h70.015625 M26,103 h70.015625"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#zNxApEWAikAECABQ">
+                                <tspan xml:space="preserve">Usuário (Proprietário)</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-7" x="245" y="40" width="95" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-7" x="245" y="40" width="95" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-7" x="245" y="40" width="95" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-7" d="M 292.5 75 L 292.5 599" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="8 3" pointer-events="all"></path>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-7" x="245" y="40" width="95" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-7" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-7">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-7"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 93px; height: 1px; padding-top: 40px; margin-left: 246px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">Interface
+                                    Web (Next.js)</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="bNxApEWAikAECABR" d="M246,52.6 h93 M246,67 h93"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#bNxApEWAikAECABR">
+                                <tspan xml:space="preserve">Interface Web (Next.js)</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-5" x="288.5" y="163" width="8" height="385"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-5" x="282.5" y="159" width="20" height="393"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-5" x="288.5" y="163" width="8" height="385"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-5" x="282.5" y="159" width="20" height="393"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="">
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-13" x="458" y="40" width="99" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-13" x="458" y="40" width="99" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-13" x="458" y="40" width="99" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-13" d="M 507.5 75 L 507.5 599" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="8 3" pointer-events="all"></path>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-13" x="458" y="40" width="99" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-13" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-13">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-13"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 97px; height: 1px; padding-top: 40px; margin-left: 459px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">Controlador
+                                    API (Laravel)</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="nNxApEWAikAECABS" d="M459,52.6 h97 M459,67 h97"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#nNxApEWAikAECABS">
+                                <tspan xml:space="preserve">Controlador API (Laravel)</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="sZj91pn6IifZyU45jr3i-2" x="503.5" y="286" width="8" height="262"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-2" x="497.5" y="282" width="20" height="270"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-2" x="503.5" y="286" width="8" height="262"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-2" x="497.5" y="282" width="20" height="270"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="">
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-19" x="783" y="40" width="104" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-19" x="783" y="40" width="104" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-19" x="783" y="40" width="104" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-19" d="M 835 75 L 835 599" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="8 3" pointer-events="all"></path>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-19" x="783" y="40" width="104" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-19" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-19">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-19"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 102px; height: 1px; padding-top: 40px; margin-left: 784px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">API
+                                    Tabela FIPE &lt;&lt;system&gt;&gt;</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="vNxApEWAikAECABT" d="M784,52.6 h102 M784,67 h102"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#vNxApEWAikAECABT">
+                                <tspan xml:space="preserve">API Tabela FIPE &lt;&lt;system&gt;&gt;</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-7" x="831" y="174" width="8" height="32"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-7" x="825" y="170" width="20" height="40"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-7" x="831" y="174" width="8" height="32"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-7" x="825" y="170" width="20" height="40"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="">
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-25" x="671" y="40" width="99" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-25" x="671" y="40" width="99" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-25" x="671" y="40" width="99" height="35"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="ym1ioS58o4zmYZKWeRd3-25" d="M 720.5 75 L 720.5 599" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="8 3" pointer-events="all"></path>
+            <rect cell-id="ym1ioS58o4zmYZKWeRd3-25" x="671" y="40" width="99" height="810"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="ym1ioS58o4zmYZKWeRd3-25" transform="translate(-0.5 -0.5)">
+                <switch cell-id="ym1ioS58o4zmYZKWeRd3-25">
+                    <foreignObject cell-id="ym1ioS58o4zmYZKWeRd3-25"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 97px; height: 1px; padding-top: 40px; margin-left: 672px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; ">Banco
+                                    de Dados (MySQL)</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="gtxApEWAikAECABU" d="M672,52.6 h97 M672,67 h97"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="12px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#gtxApEWAikAECABU">
+                                <tspan xml:space="preserve">Banco de Dados (MySQL)</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="sZj91pn6IifZyU45jr3i-3" x="716.5" y="292.76" width="8" height="207.66"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-3" x="710.5" y="288.76" width="20" height="215.66"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-3" x="716.5" y="292.76" width="8" height="207.66"
+                fill="rgba(217, 217, 217, 1)" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="sZj91pn6IifZyU45jr3i-3" x="710.5" y="288.76" width="20" height="215.66"
+                fill-opacity="0" fill="rgba(217, 217, 217, 1)" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="">
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-28" x="91" y="383" width="692" height="178"
+                fill="none" stroke="#000000" pointer-events="all"></rect>
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-28" x="91" y="383" width="692" height="178"
+                fill="none" stroke="#000000" pointer-events="all"></rect>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-28"
+                d="M 117 383 L 117 392 L 111 400 L 91 400 L 91 383 Z" fill="none" stroke="#000000"
+                stroke-miterlimit="10" pointer-events="all"></path>
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-28" fill="#000000" font-family="Helvetica"
+                font-weight="bold" text-anchor="end" font-size="12px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-28" x="107.5" y="394.5">alt</text>
+            </g>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-28" transform="translate(-0.5 -0.5)">
+                <switch cell-id="WXK0z7zFwZEZ3JJBiWFg-28">
+                    <foreignObject cell-id="WXK0z7zFwZEZ3JJBiWFg-28"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 688px; height: 1px; padding-top: 384px; margin-left: 111px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; white-space: normal; word-wrap: normal; "></div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs></defs>
+                    </svg>
+                </switch>
+            </g>
+            <path d="M 111 384 L 111 398" fill="none" stroke="#000000" stroke-opacity="0"
+                stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="">
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-29" x="91" y="400" width="692" height="65.93"
+                fill="none" stroke="none" pointer-events="all"></rect>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-29" d="M 91 465.93 L 783 465.93" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5 2" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-29" fill="#000000" font-family="Helvetica"
+                font-size="12px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-29" x="126.5" y="413.5">[Veículo já cadastrado]</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <rect cell-id="WXK0z7zFwZEZ3JJBiWFg-30" x="91" y="465.93" width="692" height="95.07"
+                fill="none" stroke="none" pointer-events="all"></rect>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-30" fill="#000000" font-family="Helvetica"
+                font-size="12px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-30" x="126.5" y="479.43">[Veículo Disponível]</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-4" d="M 64 163 L 275.88 163" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-4" d="M 287.88 163 L 275.88 169 L 275.88 157 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-8" transform="translate(-0.5 -0.5)">
+                <switch cell-id="WXK0z7zFwZEZ3JJBiWFg-8">
+                    <foreignObject cell-id="WXK0z7zFwZEZ3JJBiWFg-8"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 155px; margin-left: 165px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; background-color: #ffffff; white-space: nowrap; ">1:
+                                    informarTipoVeiculo()</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="EtxApEWAikAECABV" d="M107.328125,160.30625 h116.359375"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="11px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#EtxApEWAikAECABV" startOffset="50%"
+                                text-anchor="middle">
+                                <tspan xml:space="preserve">1: informarTipoVeiculo()</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-6" d="M 296 174 L 817.88 174" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-6" d="M 829.88 174 L 817.88 180 L 817.88 168 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-9" transform="translate(-0.5 -0.5)">
+                <switch cell-id="WXK0z7zFwZEZ3JJBiWFg-9">
+                    <foreignObject cell-id="WXK0z7zFwZEZ3JJBiWFg-9"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 167px; margin-left: 414px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; background-color: #ffffff; white-space: nowrap; ">1.1:
+                                    solicitarMarcasAnosModelos(tipo)</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="0txApEWAikAECABW" d="M321.265625,172.30625 h186.46875"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="11px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#0txApEWAikAECABW" startOffset="50%"
+                                text-anchor="middle">
+                                <tspan xml:space="preserve">1.1: solicitarMarcasAnosModelos(tipo)</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-21" d="M 835 206 L 298.24 206" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-21" d="M 309.12 200 L 297.12 206 L 309.12 212"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-21" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-21" x="412.5" y="200">1.2: retornarLista(marcas,
+                    modelos)</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-23" d="M 64 257 L 275.88 257" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-23" d="M 287.88 257 L 275.88 263 L 275.88 251 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-23" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-23" x="169.5" y="251">2:
+                    preencherPlacaRenavamKmConfirmar()</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-24" d="M 296 286 L 490.88 286" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-24" d="M 502.88 286 L 490.88 292 L 490.88 280 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-24" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-24" x="390.5" y="281">2.1:
+                    adicionarVeiculo(dados)</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-26" d="M 511 321 L 703.88 321" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-26" d="M 715.88 321 L 703.88 327 L 703.88 315 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-26" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-26" x="607.5" y="316">2.1.1:
+                    consultarRenavamPlaca(placa)</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-31" d="M 717 356 L 513.24 356" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="WXK0z7zFwZEZ3JJBiWFg-31" d="M 524.12 350 L 512.12 356 L 524.12 362"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="WXK0z7zFwZEZ3JJBiWFg-31" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="WXK0z7zFwZEZ3JJBiWFg-31" x="613.5" y="351">2.1.2:
+                    retornarStatusVeiculo</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="nPqWRSKcUaoksCkZmdlJ-1" d="M 504 430 L 298.24 430" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="nPqWRSKcUaoksCkZmdlJ-1" d="M 309.12 424 L 297.12 430 L 309.12 436"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="5TFIo44op6c3T1PkcAuO-1" transform="translate(-0.5 -0.5)">
+                <switch cell-id="5TFIo44op6c3T1PkcAuO-1">
+                    <foreignObject cell-id="5TFIo44op6c3T1PkcAuO-1"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 421px; margin-left: 402px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; background-color: #ffffff; white-space: nowrap; ">
+                                    erroVeiculoExistente</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="ctxApEWAikAECABX" d="M352.359375,426.30625 h100.28125"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="11px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#ctxApEWAikAECABX" startOffset="50%"
+                                text-anchor="middle">
+                                <tspan xml:space="preserve">erroVeiculoExistente</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="5TFIo44op6c3T1PkcAuO-2" d="M 289 450 L 66.24 450" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="5TFIo44op6c3T1PkcAuO-2" d="M 77.12 444 L 65.12 450 L 77.12 456"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="5TFIo44op6c3T1PkcAuO-2" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="5TFIo44op6c3T1PkcAuO-2" x="182.5" y="445">exibirOpcaoTransferencia()</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="zfAq1GAh7nGr_8d4_qAh-1" d="M 511 483 L 703.88 483" fill="none"
+                stroke="#000000" stroke-miterlimit="10" pointer-events="stroke"></path>
+            <path cell-id="zfAq1GAh7nGr_8d4_qAh-1" d="M 715.88 483 L 703.88 489 L 703.88 477 Z"
+                fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="CcX9dhJumlot2E9oMicI-1" transform="translate(-0.5 -0.5)">
+                <switch cell-id="CcX9dhJumlot2E9oMicI-1">
+                    <foreignObject cell-id="CcX9dhJumlot2E9oMicI-1"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 476px; margin-left: 612px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; background-color: #ffffff; white-space: nowrap; ">
+                                    salvarVeiculo()</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="8txApEWAikAECABY" d="M576.4375,481.30625 h72.140625"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="11px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#8txApEWAikAECABY" startOffset="50%"
+                                text-anchor="middle">
+                                <tspan xml:space="preserve">salvarVeiculo()</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="CcX9dhJumlot2E9oMicI-3" d="M 504 502 L 298.24 502" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="CcX9dhJumlot2E9oMicI-3" d="M 309.12 496 L 297.12 502 L 309.12 508"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="CcX9dhJumlot2E9oMicI-3" fill="#000000" font-family="Helvetica"
+                text-anchor="middle" font-size="11px">
+                <text cell-id="CcX9dhJumlot2E9oMicI-3" x="400.5" y="498">retornarSucesso()</text>
+            </g>
+        </g>
+        <g shape-node="">
+            <path cell-id="PdXkJB2Y-hg73KGCM4EL-1" d="M 289 526 L 66.24 526" fill="none"
+                stroke="#000000" stroke-miterlimit="10" stroke-dasharray="5" pointer-events="stroke"></path>
+            <path cell-id="PdXkJB2Y-hg73KGCM4EL-1" d="M 77.12 520 L 65.12 526 L 77.12 532"
+                fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all"></path>
+        </g>
+        <g shape-node="" text-node="">
+            <g cell-id="x7nqvOUQW8157rUNx-Xt-1" transform="translate(-0.5 -0.5)">
+                <switch cell-id="x7nqvOUQW8157rUNx-Xt-1">
+                    <foreignObject cell-id="x7nqvOUQW8157rUNx-Xt-1"
+                        style="overflow: visible; text-align: left;" pointer-events="none"
+                        width="100%" height="100%"
+                        requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml"
+                            style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 518px; margin-left: 197px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                                <div ani=""
+                                    style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; word-break: normal; pointer-events: all; background-color: #ffffff; white-space: nowrap; ">
+                                    exibirMensagemSucesso()</div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <svg width="100%" height="100%">
+                        <defs>
+                            <path id="itxApEWAikAECABZ" d="M132.390625,523.30625 h130.21875"></path>
+                        </defs>
+                        <text fill="rgb(0, 0, 0)" font-size="11px"
+                            font-family="Helvetica, &quot;VP Default&quot;" font-weight="400">
+                            <textPath xlink:href="#itxApEWAikAECABZ" startOffset="50%"
+                                text-anchor="middle">
+                                <tspan xml:space="preserve">exibirMensagemSucesso()</tspan>
+                            </textPath>
+                        </text>
+                    </svg>
+                </switch>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"></g>
+        <a transform="translate(0,-5)">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%"></text>
+        </a>
+    </switch>
+</svg>

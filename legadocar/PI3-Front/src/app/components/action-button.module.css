@@ -1,0 +1,97 @@
+.button {
+  align-items: center;
+  border-radius: 12px;
+  display: flex;
+  font-size: 0.92rem;
+  font-weight: 720;
+  gap: 8px;
+  justify-content: center;
+  min-height: 50px;
+  padding: 12px 18px;
+  transition: background 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+  width: 100%;
+}
+
+.primary {
+  background: var(--app-blue);
+  box-shadow: 0 9px 18px rgba(7, 71, 147, 0.2);
+  color: #fff;
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--app-blue-hover);
+  box-shadow: 0 11px 23px rgba(7, 71, 147, 0.25);
+  transform: translateY(-1px);
+}
+
+.secondary {
+  background: #eef2f8;
+  color: var(--app-blue);
+}
+
+.secondary:hover:not(:disabled) {
+  background: #e5eaf2;
+}
+
+.success {
+  background: var(--app-success);
+  box-shadow: 0 9px 18px rgba(18, 102, 59, 0.2);
+  color: #fff;
+}
+
+.success:hover:not(:disabled) {
+  background: #0e5531;
+  box-shadow: 0 11px 23px rgba(18, 102, 59, 0.25);
+  transform: translateY(-1px);
+}
+
+.danger {
+  background: var(--app-danger);
+  color: #fff;
+}
+
+.danger:hover:not(:disabled) {
+  background: #951d14;
+  transform: translateY(-1px);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+  transform: none;
+}
+
+.button:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.22);
+  outline-offset: 2px;
+}
+
+.danger:focus-visible {
+  outline-color: rgba(180, 35, 24, 0.24);
+}
+
+.success:focus-visible {
+  outline-color: rgba(18, 102, 59, 0.24);
+}
+
+@media (min-width: 1200px) {
+  .button {
+    border-radius: 10px;
+    justify-self: end;
+    max-width: 100%;
+    min-height: 44px;
+    min-width: 128px;
+    padding: 10px 20px;
+    width: fit-content;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}
