@@ -1,0 +1,473 @@
+# API
+
+###
+# group: Settings / Public
+# @name Get Legal Settings (Terms and Privacy)
+GET {{base_uri}}/api/settings/legal
+Accept: application/json
+
+###
+# group: Settings / Public
+# @name Get Specific Setting by Key
+GET {{base_uri}}/api/settings/terms_of_use
+Accept: application/json
+
+###
+# group: Login
+# @name Pre-Register
+# Cria uma nova conta de usuário.
+POST {{base_uri}}/api/auth/pre-register
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Test User",
+    "email": "user@example.com"
+}
+
+<> ./API_responses/success.201.json
+// {{home_uri}}/api/register
+<> ./API_responses/unprocessable_content.422.json
+// {{base_uri}}/api/register
+
+###
+# group: Login
+# @name Validate Code
+POST {{base_uri}}/api/auth/validate-email
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "code": "{{verification_code}}",
+    "email": "user@example.com"
+}
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+<> ./API_responses/success.201.json
+// {{home_uri}}/api/register
+<> ./API_responses/unprocessable_content.422.json
+// {{base_uri}}/api/register
+
+###
+# group: Login
+# @name Register
+POST {{base_uri}}/api/auth/register
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Test User",
+    "document": "{{document}}",
+    "document_type": "CPF",
+    "email": "user@example.com",
+    "password": "{{password}}",
+    "password_confirmation": "{{password}}",
+    "terms_accepted": true
+}
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+<> ./API_responses/success.201.json
+// {{home_uri}}/api/register
+<> ./API_responses/unprocessable_content.422.json
+// {{base_uri}}/api/register
+
+###
+# group: Login
+# @name Login
+POST {{base_uri}}/api/auth/login
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "email": "admin@example.com",
+    "password": "{{password}}"
+}
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+<> ./API_responses/success.200.json
+// {{base_uri}}/api/login
+<> ./API_responses/unauthorized.401.json
+// {{base_uri}}/api/login
+
+###
+# group: Reset Password
+# @name Forgot Password
+POST {{base_uri}}/api/auth/forgot-password
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "email": "user@example.com"
+}
+
+###
+# group: Reset Password
+# @name Reset Validate Code
+POST {{base_uri}}/api/auth/validate-reset-code
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "code": "{{verification_code}}",
+    "email": "user@example.com"
+}
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+###
+# group: Reset Password
+# @name Reset Password
+POST {{base_uri}}/api/auth/reset-password
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "email": "user@example.com",
+    "password": "{{password}}",
+    "password_confirmation": "{{password}}"
+}
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+###
+# group: User
+# @name Current User
+GET {{base_uri}}/api/me
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_1.json
+// {{base_uri}}/api/me
+<> ./API_responses/unauthorized.401_1.json
+// {{base_uri}}/api/me
+
+###
+# group: User
+# @name Refresh Token
+POST {{base_uri}}/api/auth/refresh
+Authorization: Bearer {{token}}
+Accept: application/json
+
+> {%
+    client.global.set("token", response.body.data.access_token);
+    client.log("Variável token definida.");
+%}
+
+<> ./API_responses/success.200_2.json
+// {{base_uri}}/api/auth/refresh
+<> ./API_responses/unauthorized.401_2.json
+// {{base_uri}}/api/auth/refresh
+
+###
+# group: User
+# @name Logout
+POST {{base_uri}}/api/auth/logout
+Authorization: Bearer {{token}}
+Accept: application/json
+
+> {%
+    client.global.set("token", "");
+    client.log("Variável token definida como vazia");
+%}
+
+<> ./API_responses/success.200_3.json
+// {{base_uri}}/api/auth/logout
+<> ./API_responses/unauthorized.401_3.json
+// {{base_uri}}/api/auth/logout
+
+###
+# group: User
+# @name Destroy User
+DELETE {{base_uri}}/api/me
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/unauthorized.401_4.json
+// {{base_uri}}/api/me
+<> ./API_responses/success.200_4.json
+// {{base_uri}}/api/me
+
+###
+# group: User
+# @name Update Email
+PATCH {{base_uri}}/api/me
+Authorization: Bearer {{token}}
+Accept: application/json
+X-Action-Token: {{action_token}}
+Content-Type: application/json
+
+{
+    "email": "new-user@example.com"
+}
+
+<> ./API_responses/unauthorized.401_5.json
+// {{base_uri}}/api/me
+<> ./API_responses/success.200_5.json
+// {{base_uri}}/api/me
+
+###
+# group: App / Vehicles
+# @name List all vehicles
+GET {{base_uri}}/api/vehicles?
+    per_page=15&
+    page=1&
+    filter[brand]=Chevrolet&
+    sort=year
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_6.json
+// {{base_uri}}/api/vehicles?per_page=15&page=1
+<> ./API_responses/success_(filtered_by_brand).200.json
+// {{base_uri}}/api/vehicles?per_page=15&page=1&filter[brand]=Chevrolet&sort=year
+<> ./API_responses/success_(sorted_by_mileage).200.json
+// {{base_uri}}/api/vehicles?per_page=15&page=1&filter[brand]=Chevrolet&sort=mileage
+
+###
+# group: App / Vehicles
+# @name Show vehicle
+GET {{base_uri}}/api/vehicles/1
+Authorization: Bearer {{token}}
+
+<> ./API_responses/success.200_7.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+<> ./API_responses/not_found.404.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+
+###
+# group: App / Vehicles
+# @name Store vehicle
+POST {{base_uri}}/api/vehicles
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "type": "car",
+    "brand": "VW - Volkswagen",
+    "brand_code": "1",
+    "model": "VOYAGE Trendline 1.6 T.Flex 8V 4p",
+    "color": "silver",
+    "year": 2015,
+    "plate": "{{vehicle_plate}}",
+    "mileage": 111800,
+    "renavam": "{{renavam}}"
+}
+
+> {%
+    client.global.set("vehicle_id", response.body.data.id);
+    client.log("Variável vehicle_id definida.");
+%}
+
+<> ./API_responses/success.200_8.json
+// {{base_uri}}/api/vehicles
+<> ./API_responses/unprocessable_content.422_1.json
+// {{home_uri}}/api/vehicles
+<> ./API_responses/unauthorized.401_6.json
+// {{base_uri}}/api/vehicles
+
+###
+# group: App / Vehicles
+# @name Update vehicle
+PUT {{base_uri}}/api/vehicles/{{vehicle_id}}
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "mileage": 111259,
+    "color": "blue"
+}
+
+<> ./API_responses/success.200_9.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+<> ./API_responses/unprocessable_content.422_2.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+
+###
+# group: App / Vehicles
+# @name Delete Vehicle
+DELETE {{base_uri}}/api/vehicles/{{vehicle_id}}
+Authorization: Bearer {{token}}
+Accept: application/json
+X-Action-Token: {{action_token}}
+
+<> ./API_responses/success.200_10.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+<> ./API_responses/not_found.404.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+<> ./API_responses/internal_server_error.500.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}
+
+###
+# group: App / Vehicles
+# @name Change Plate Type
+POST {{base_uri}}/api/vehicles/{{vehicle_id}}/change-plate
+Authorization: Bearer {{token}}
+
+###
+# group: App / Service Types
+# @name List Service Types
+GET {{base_uri}}/api/service-types?
+    page=1&
+    per_page=15&
+    filter[description]=filtro
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_11.json
+// {{base_uri}}/api/service-types?page=1&per_page=15
+<> ./API_responses/success_(filtered_by_description).200.json
+// {{base_uri}}/api/service-types?page=1&per_page=15&filter[description]=filtro
+
+###
+# group: App / Service Types
+# @name List Service Type Fields
+GET {{base_uri}}/api/service-types/oil_change/fields
+Authorization: Bearer {{token}}
+
+###
+# group: App / Maintenances
+# @name List all maintenances
+GET {{base_uri}}/api/maintenances/?
+    per_page=15&
+    page=1&
+    filter[vehicle.plate]={{vehicle_plate}}&
+    sort=mileage
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_12.json
+// {{base_uri}}/api/maintenances/?per_page=15&page=1
+<> ./API_responses/success_(filtered_by_vehicle_plate).200.json
+// {{base_uri}}/api/maintenances/?per_page=15&page=1&filter[vehicle.plate]={{vehicle_plate}}&sort=mileage
+<> ./API_responses/success_(sorted_by_mileage).200_1.json
+// {{base_uri}}/api/maintenances/?per_page=15&page=1&filter[vehicle.plate]={{vehicle_plate}}&sort=mileage
+<> ./API_responses/unauthorized.401_7.json
+// {{base_uri}}/api/maintenances/?per_page=15&page=1
+
+###
+# group: App / Maintenances
+# @name List all maintenances by vehicle
+GET {{base_uri}}/api/vehicles/{{vehicle_id}}/maintenances/?
+    per_page=15&
+    page=1&
+    filter[service_date]=2025-10-19&
+    sort=-mileage
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_13.json
+// /api/vehicles/{{vehicle_id}}/maintenances/?per_page=15&page=1
+<> ./API_responses/success_(filtered_by_service_date).200.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}/maintenances/?per_page=15&page=1&filter[service_date]=2025-10-19&sort=-mileage
+<> ./API_responses/success_(sorted_by_mileage).200_2.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}/maintenances/?per_page=15&page=1&filter[service_date]=2025-10-19&sort=-mileage
+
+###
+# group: App / Maintenances
+# @name Show maintenance
+GET {{base_uri}}/api/maintenances/{{maintenance_id}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_14.json
+// {{home_uri}}/api/maintenances/{{maintenance_id}}
+<> ./API_responses/unauthorized.401_8.json
+// {{base_uri}}/api/maintenances/{{maintenance_id}}
+
+###
+# group: App / Maintenances
+# @name Store maintenance
+POST {{base_uri}}/api/maintenances
+Authorization: Bearer {{token}}
+Accept: application/json
+Content-Type: application/json
+
+{
+    "vehicle_id": {{vehicle_id}},
+    "maintenances": [
+        {
+            "service_type_id": 1,
+            "description": "Troca preventiva de óleo e filtro do motor",
+            "cost": 340.00,
+            "service_date": "2026-09-12",
+            "mileage": 111259,
+            "payload": {
+                "oil_brand": "Castrol",
+                "oil_viscosity": "5W-40",
+                "oil_base": "Sintético",
+                "quantity_liters": 4.0,
+                "oil_filter_replaced": true,
+                "oil_filter_brand": "Tecfil PSL560",
+                "engine_flush": false,
+                "engine_flush_brand": null,
+                "next_change_mileage": 121259
+            }
+        }
+    ]
+}
+
+> {%
+    client.global.set("maintenance_id", response.body.data.id);
+    client.log("Variável maintenance_id definida.");
+%}
+
+<> ./API_responses/success.200_15.json
+// {{base_uri}}/api/maintenances
+<> ./API_responses/unauthorized.401_9.json
+// {{base_uri}}/api/maintenances
+<> ./API_responses/unprocessable_content.422_3.json
+// {{base_uri}}/api/maintenances
+
+###
+# group: App / Maintenance Alerts
+# @name List all maintenance alerts by vehicle
+GET {{base_uri}}/api/vehicles/{{vehicle_id}}/maintenance-alerts/?
+    per_page=15&
+    page=1&
+    filter[description]=anual&
+    sort=-created_at
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses/success.200_16.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}/alerts/?per_page=15&page=1
+<> ./API_responses/success_(filtered_by_description).200_1.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}/alerts/?per_page=15&page=1&filter[description]=anual&sort=created_at
+<> ./API_responses/success_(sorted_by_created_at).200.json
+// {{base_uri}}/api/vehicles/{{vehicle_id}}/alerts/?per_page=15&page=1&filter[description]=anual&sort=-created_at
+
+###
+# group: App / Maintenance Alerts
+# @name Show maintenance alert
+GET {{base_uri}}/api/vehicles/{{vehicle_id}}/maintenance-alerts/{{maintenance_alert_id}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+<> ./API_responses

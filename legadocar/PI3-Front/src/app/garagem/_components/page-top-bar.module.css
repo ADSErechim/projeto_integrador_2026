@@ -1,0 +1,114 @@
+.topBar {
+  align-items: center;
+  background: rgba(247, 246, 252, 0.96);
+  border-bottom: 1px solid #e5e6ed;
+  box-shadow: 0 8px 20px rgba(30, 42, 70, 0.055);
+  display: grid;
+  grid-template-columns: 48px 1fr 48px;
+  margin: 0 -14px;
+  min-height: 68px;
+  padding: calc(10px + env(safe-area-inset-top)) 10px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 15;
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .topBar {
+    -webkit-backdrop-filter: blur(14px) saturate(145%);
+    backdrop-filter: blur(14px) saturate(145%);
+    background: rgba(247, 246, 252, 0.84);
+  }
+}
+
+.topBar h1 {
+  --app-page-title-size: 1.2rem;
+  text-align: center;
+}
+
+.backButton {
+  color: #074793;
+  display: grid;
+  height: 44px;
+  place-items: center;
+  width: 44px;
+}
+
+.backButton:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.24);
+  outline-offset: 2px;
+}
+
+.desktopNavigation {
+  display: none;
+}
+
+@media (min-width: 760px) {
+  .topBar {
+    margin-left: -28px;
+    margin-right: -28px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .topBar h1 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .topBar {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: transparent;
+    box-shadow: none;
+    gap: 16px;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    margin: 0 0 28px;
+    min-height: 118px;
+    padding: 24px 0;
+    position: static;
+    z-index: auto;
+  }
+
+  .topBar h1 {
+    font-size: 1.9rem;
+    text-align: left;
+  }
+
+  .backButton {
+    background: var(--app-surface);
+    border: 1px solid var(--app-line);
+    border-radius: 11px;
+  }
+
+  .desktopNavigation {
+    display: flex;
+    gap: 12px;
+  }
+
+  .desktopNavigation a {
+    align-items: center;
+    background: var(--app-surface);
+    border: 1px solid var(--app-line);
+    border-radius: 11px;
+    color: var(--app-blue);
+    display: inline-flex;
+    font-size: 0.85rem;
+    font-weight: 700;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 14px;
+  }
+
+  .backButton:hover,
+  .desktopNavigation a:hover {
+    background: var(--app-blue-soft);
+    border-color: #c9d4e6;
+  }
+
+  .desktopNavigation a:focus-visible {
+    outline: 3px solid var(--app-focus-ring);
+    outline-offset: 2px;
+  }
+}

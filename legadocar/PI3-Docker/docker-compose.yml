@@ -1,0 +1,58 @@
+services:
+  webserver:
+    image: nginx:alpine
+    ports:
+      - "8000:80"
+    volumes:
+      - ./backend/PI3-API:/var/www/backend
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - backend
+    networks:
+      - dev_network
+
+  # API Laravel (PHP 8.5 FPM)
+  backend:
+    build:
+      context: ./docker/php   
+      dockerfile: Dockerfile
+    volumes:
+      - ./backend/PI3-API:/var/www/backend
+    networks:
+      - dev_network
+    depends_on:
+      - db
+
+  # Frontend Next.js (Node)
+  frontend:
+    build:
+      context: ./docker/node   
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend/PI3-Front:/app  
+      # - /app/node_modules
+    networks:
+      - dev_network
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api
+
+  db:
+    image: mysql:8.0
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: PI_3
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - dev_network
+
+networks:
+  dev_network:
+    driver: bridge
+
+volumes:
+  db_data:
