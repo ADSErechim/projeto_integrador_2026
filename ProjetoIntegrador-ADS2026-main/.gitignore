@@ -1,0 +1,7 @@
+# Arquivos enviados em teste (dados pessoais, LGPD)
+/backend/uploads/
+# Configuracao local de IDE e editor (inclui a credencial de conexao da IDE em .idea/dataSources.xml)
+/.idea/
+/.vscode/
+# Certificado publico de CA guardado localmente, sem uso no codigo
+/DigiCertTLSECCP384RootG5.crt.pem
