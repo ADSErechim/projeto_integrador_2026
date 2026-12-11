@@ -1,0 +1,710 @@
+.pageHeader {
+  --app-page-header-margin: 18px;
+  background: #f7f6fc;
+  box-shadow: 0 7px 18px rgba(30, 42, 70, 0.055);
+  justify-content: space-between;
+  min-height: 82px;
+  position: sticky;
+  top: 0;
+  z-index: 25;
+}
+
+.headerIntroduction {
+  min-width: 0;
+}
+
+.headerIntroduction p {
+  color: var(--app-muted);
+  font-size: 0.74rem;
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+.headerActions {
+  display: contents;
+}
+
+.profileLink {
+  display: none;
+}
+
+.dashboardGrid {
+  display: grid;
+  gap: 26px;
+}
+
+.expenseSection,
+.vehiclesSection {
+  min-width: 0;
+}
+
+.sectionHeader {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.sectionHeader h2 {
+  color: #22252e;
+  font-size: 1.45rem;
+  letter-spacing: -0.035em;
+}
+
+.sectionHeader p {
+  color: var(--app-muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+.transferNotice {
+  align-items: center;
+  background: var(--app-success-soft);
+  border: 1px solid rgba(18, 102, 59, 0.48);
+  border-radius: 13px;
+  box-shadow: 0 6px 18px rgba(18, 102, 59, 0.1);
+  color: var(--app-success);
+  display: grid;
+  gap: 11px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  margin-bottom: 15px;
+  min-height: 70px;
+  overflow: hidden;
+  padding: 11px 13px;
+  position: relative;
+}
+
+.transferNotice::before {
+  background: var(--app-success);
+  bottom: 0;
+  content: "";
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 4px;
+}
+
+.transferNotice:hover {
+  background: #def3e7;
+  border-color: var(--app-success);
+  box-shadow: 0 8px 22px rgba(18, 102, 59, 0.15);
+}
+
+.transferNotice:focus-visible {
+  outline: 3px solid rgba(18, 102, 59, 0.22);
+  outline-offset: 2px;
+}
+
+.transferNoticeIcon {
+  align-items: center;
+  background: var(--app-success);
+  border-radius: 10px;
+  color: #fff;
+  display: flex;
+  height: 42px;
+  justify-content: center;
+  width: 42px;
+}
+
+.transferNotice > span:nth-child(2) {
+  display: grid;
+  gap: 3px;
+}
+
+.transferNotice strong {
+  color: var(--app-ink);
+  font-size: 0.84rem;
+}
+
+.transferNotice small {
+  color: var(--app-muted);
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.vehicleList {
+  display: grid;
+  gap: 14px;
+}
+
+.registrationAvailability {
+  color: var(--app-muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  margin-top: 14px;
+  text-align: center;
+}
+
+.loadingState,
+.requestState {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e2e4ec;
+  border-radius: 17px;
+  color: #5f6675;
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  min-height: 150px;
+  padding: 24px;
+  text-align: center;
+}
+
+.loadingState {
+  grid-template-columns: auto auto;
+  justify-content: center;
+  min-height: 110px;
+}
+
+.loadingIcon {
+  animation: garage-spin 850ms linear infinite;
+  color: #074793;
+}
+
+.requestState h3 {
+  color: #252830;
+  font-size: 1.08rem;
+}
+
+.requestState p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  max-width: 420px;
+}
+
+.requestState button {
+  background: #074793;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  min-height: 42px;
+  padding: 0 18px;
+}
+
+.requestState button:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.24);
+  outline-offset: 2px;
+}
+
+.vehicleCard {
+  --app-card-border: #e2e4ec;
+  --app-card-padding: 20px 21px;
+  --app-card-radius: 17px;
+  --app-card-shadow: 0 4px 14px rgba(34, 46, 78, 0.05);
+  display: block;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.vehicleCard:hover {
+  border-color: #c9d4e6;
+  box-shadow: 0 8px 20px rgba(34, 46, 78, 0.08);
+  transform: translateY(-1px);
+}
+
+.vehicleCard:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.24);
+  outline-offset: 2px;
+}
+
+.vehicleHeading {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.vehicleIdentity {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  gap: 11px;
+  min-width: 0;
+}
+
+.vehicleCopy {
+  flex: 1;
+  min-width: 0;
+}
+
+.brandLogo {
+  --vehicle-brand-logo-size: 50px;
+}
+
+.vehicleHeading h3 {
+  color: #252830;
+  font-size: 1.14rem;
+  letter-spacing: -0.02em;
+}
+
+.vehicleOverview {
+  align-items: center;
+  color: #5f6675;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin-top: 10px;
+}
+
+.vehicleTypeIcon {
+  align-items: center;
+  color: #9299a6;
+  display: inline-flex;
+  justify-content: center;
+  width: 29px;
+}
+
+.vehicleMetadata {
+  display: grid;
+  font-size: 0.82rem;
+  gap: 4px;
+  min-width: 0;
+}
+
+.vehicleMetadata > strong {
+  color: #3f4654;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mileageValue {
+  align-items: center;
+  display: inline-flex;
+  gap: 6px;
+}
+
+.maintenanceSummary {
+  border-top: 1px solid #e7e9ef;
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 13px;
+}
+
+.maintenanceRow {
+  align-items: center;
+  display: flex;
+  font-size: 0.78rem;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.maintenanceRow > span {
+  align-items: center;
+  color: #5b6372;
+  display: inline-flex;
+  font-weight: 690;
+  gap: 6px;
+}
+
+.maintenanceRow > strong {
+  color: #074793;
+  flex: 0 0 auto;
+  font-size: 0.79rem;
+}
+
+.overdueRow > span,
+.overdueRow > strong {
+  color: #b42318;
+}
+
+.addVehicleButton {
+  --app-floating-action-size: 62px;
+  transition: background 150ms ease, transform 180ms ease;
+  z-index: 22;
+}
+
+.addVehicleButtonOpen {
+  transform: rotate(45deg);
+}
+
+.addVehicleLabel {
+  display: none;
+}
+
+.addMenuBackdrop {
+  background: rgba(18, 26, 41, 0.32);
+  border: 0;
+  inset: 0;
+  position: fixed;
+  z-index: 20;
+}
+
+.addVehicleMenu {
+  background: #fff;
+  border: 1px solid #dfe3ec;
+  border-radius: 15px;
+  bottom: calc(var(--app-floating-action-bottom, 90px + env(safe-area-inset-bottom)) + 76px);
+  box-shadow: 0 18px 38px rgba(24, 37, 63, 0.2);
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  position: fixed;
+  right: max(14px, calc((100vw - var(--app-content-width)) / 2 + 28px));
+  width: min(340px, calc(100vw - 28px));
+  z-index: 21;
+}
+
+.addVehicleMenu header {
+  display: grid;
+  gap: 2px;
+  padding: 4px 5px 7px;
+}
+
+.addVehicleMenu header strong {
+  color: var(--app-ink);
+  font-size: 0.95rem;
+}
+
+.addVehicleMenu header span {
+  color: var(--app-muted);
+  font-size: 0.76rem;
+}
+
+.addVehicleMenu > a {
+  align-items: center;
+  border: 1px solid var(--app-line);
+  border-radius: 11px;
+  color: var(--app-ink);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  min-height: 70px;
+  padding: 11px 12px;
+}
+
+.addVehicleMenu > a:hover {
+  background: #f7f9fd;
+  border-color: #c9d4e6;
+}
+
+.addVehicleMenu > a:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.2);
+  outline-offset: 1px;
+}
+
+.addVehicleMenu > a > span:nth-child(2) {
+  display: grid;
+  gap: 2px;
+}
+
+.addMenuTitleRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+}
+
+.draftBadge {
+  align-items: center;
+  background: var(--app-success-soft);
+  border: 1px solid rgba(18, 102, 59, 0.25);
+  border-radius: 999px;
+  color: var(--app-success);
+  display: inline-flex;
+  font-size: 0.64rem;
+  font-style: normal;
+  font-weight: 700;
+  gap: 4px;
+  line-height: 1;
+  padding: 4px 7px;
+  white-space: nowrap;
+}
+
+.addVehicleMenu > a strong {
+  font-size: 0.84rem;
+}
+
+.addVehicleMenu > a small {
+  color: var(--app-muted);
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.addMenuIcon {
+  align-items: center;
+  background: var(--app-blue-soft);
+  border-radius: 9px;
+  color: var(--app-blue);
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.loadMoreButton {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #cbd5e3;
+  border-radius: 10px;
+  color: var(--app-blue);
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 750;
+  gap: 8px;
+  justify-content: center;
+  justify-self: center;
+  min-height: 42px;
+  padding: 9px 18px;
+}
+
+.loadMoreButton:hover:not(:disabled) {
+  background: var(--app-blue-soft);
+}
+
+.loadMoreButton:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.22);
+  outline-offset: 2px;
+}
+
+.loadMoreButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.loadMoreError {
+  color: var(--app-danger, #b42318);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+@keyframes garage-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 1200px) {
+  .pageHeader {
+    --app-page-title-size: 1.9rem;
+    align-items: center;
+    box-shadow: none;
+    justify-content: space-between;
+    margin: 0 0 30px;
+    min-height: 118px;
+    padding: 24px 0;
+    position: sticky;
+    transition: min-height 180ms ease, padding 180ms ease, box-shadow 180ms ease;
+  }
+
+  .pageHeader :global(.app-page-title) {
+    transition: font-size 180ms ease;
+  }
+
+  .pageHeaderCompact {
+    --app-page-title-size: 1.5rem;
+    box-shadow: none;
+    isolation: isolate;
+    min-height: 74px;
+    padding: 10px 0;
+  }
+
+  .pageHeaderCompact::before {
+    background: #f7f6fc;
+    box-shadow: 0 8px 22px rgba(30, 42, 70, 0.08);
+    content: "";
+    inset: 0 calc(50% - 50vw);
+    pointer-events: none;
+    position: absolute;
+    z-index: -1;
+  }
+
+  .pageHeaderCompact .headerIntroduction p {
+    margin-top: 0;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+
+  .headerIntroduction p {
+    font-size: 0.82rem;
+    margin-top: 6px;
+    max-height: 2em;
+    opacity: 1;
+    transition: max-height 180ms ease, margin 180ms ease, opacity 140ms ease;
+  }
+
+  .dashboardGrid {
+    align-items: start;
+    gap: 28px;
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+
+  .headerActions {
+    align-items: center;
+    display: flex;
+    gap: 12px;
+  }
+
+  .profileLink {
+    align-items: center;
+    background: var(--app-surface);
+    border: 1px solid var(--app-line);
+    border-radius: 11px;
+    color: var(--app-blue);
+    display: inline-flex;
+    font-size: 0.85rem;
+    font-weight: 700;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 14px;
+  }
+
+  .profileLink:hover {
+    background: var(--app-blue-soft);
+    border-color: #c9d4e6;
+  }
+
+  .profileLink:focus-visible {
+    outline: 3px solid var(--app-focus-ring);
+    outline-offset: 2px;
+  }
+
+  .vehiclesSection {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .vehiclesSection .sectionHeader {
+    order: -1;
+  }
+
+  .expenseSection {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 46px;
+  }
+
+  .expenseCard {
+    --expense-chart-columns: minmax(0, 1fr);
+    --expense-chart-height: 164px;
+    --expense-filter-columns: minmax(0, 1fr);
+    --expense-title-display: none;
+    --expense-trigger-size: 1rem;
+  }
+
+  .sectionHeader {
+    align-items: center;
+    min-height: 28px;
+    margin-bottom: 18px;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.2rem;
+  }
+
+  .transferNotice {
+    margin-bottom: 24px;
+    min-height: 74px;
+    padding: 14px 18px;
+  }
+
+  .vehicleList {
+    align-items: stretch;
+    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vehicleCard {
+    --app-card-padding: 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 238px;
+  }
+
+  .vehicleHeading h3 {
+    font-size: 1.08rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .vehicleOverview {
+    margin-block: 16px 22px;
+  }
+
+  .maintenanceSummary {
+    margin-top: auto;
+    padding-top: 16px;
+  }
+
+  .registrationAvailability {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .addVehicleButton {
+    border-radius: 11px;
+    bottom: auto;
+    box-shadow: 0 4px 12px rgba(7, 71, 147, 0.12);
+    font-size: 0.85rem;
+    font-weight: 700;
+    gap: 9px;
+    height: 46px;
+    padding: 0 18px;
+    position: relative;
+    right: auto;
+    width: auto;
+    z-index: 24;
+  }
+
+  .addVehicleButton svg {
+    height: 21px;
+    transition: transform 180ms ease;
+    width: 21px;
+  }
+
+  .addVehicleButtonOpen {
+    transform: none;
+  }
+
+  .addVehicleButtonOpen svg {
+    transform: rotate(45deg);
+  }
+
+  .addVehicleLabel {
+    display: inline;
+  }
+
+  .addVehicleMenu {
+    bottom: auto;
+    position: absolute;
+    right: 0;
+    top: calc(100% - 20px);
+    width: 360px;
+    z-index: 23;
+  }
+
+  .pageHeaderCompact .addVehicleMenu {
+    top: calc(100% + 6px);
+  }
+
+  .addMenuBackdrop {
+    z-index: 21;
+  }
+
+  .loadingState,
+  .requestState,
+  .loadMoreError,
+  .loadMoreButton {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pageHeader,
+  .pageHeader :global(.app-page-title),
+  .headerIntroduction p {
+    transition: none;
+  }
+}
+
+@media (min-width: 1600px) {
+  .dashboardGrid {
+    grid-template-columns: minmax(0, 1fr) 360px;
+  }
+}

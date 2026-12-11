@@ -1,0 +1,50 @@
+.actionPanel {
+  background: #f8faff;
+  border: 1px solid var(--app-line);
+  border-radius: 12px;
+  display: grid;
+  gap: 16px;
+  margin: 18px auto 12px;
+  max-width: 460px;
+  padding: 18px;
+}
+
+.completionHeading {
+  align-items: center;
+  display: grid;
+  gap: 11px;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.completionHeading {
+  color: var(--app-primary);
+}
+
+.completionHeading h2 {
+  color: var(--app-ink);
+  font-size: 1rem;
+}
+
+.completionHeading p {
+  color: var(--app-muted);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  margin-top: 3px;
+}
+
+.completionRecoveryActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (min-width: 1200px) {
+  .actionPanel {
+    margin: 0 max(0px, calc((100% - 1160px) / 2)) 40px auto;
+    max-width: 836px;
+    padding: 22px 28px;
+    width: calc(100% - 324px);
+  }
+
+}

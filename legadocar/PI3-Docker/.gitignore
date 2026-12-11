@@ -1,0 +1,33 @@
+# Arquivos de Ambiente e Segredos
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Dados do Docker e Banco de Dados Local
+db_data/
+*.sql
+*.sqlite
+
+# Editores e IDEs (VS Code, JetBrains, etc)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs e Arquivos Temporários
+*.log
+.tmp/
+temp/
+
+# Dependências (Caso algum comando rode fora dos sub-repositórios)
+node_modules/
+vendor/

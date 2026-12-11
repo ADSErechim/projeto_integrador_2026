@@ -1,0 +1,813 @@
+.vehicleHero {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dfe3ed;
+  border-radius: 17px;
+  box-shadow: 0 12px 32px rgba(26, 40, 72, 0.075);
+  margin: 18px auto 20px;
+  max-width: 560px;
+  padding: 22px 16px 16px;
+  width: 100%;
+}
+
+.vehicleIdentity {
+  align-items: center;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.vehicleIdentityCopy {
+  display: grid;
+  gap: 3px;
+  justify-items: center;
+  min-width: 0;
+}
+
+.brandLogo {
+  --vehicle-brand-logo-size: 96px;
+  margin-bottom: 2px;
+}
+
+.vehicleHero h2 {
+  color: #20222c;
+  font-size: 1.45rem;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  max-width: 100%;
+}
+
+.vehicleBrand {
+  color: #5f6675;
+  font-size: 0.76rem;
+  font-weight: 680;
+}
+
+.vehicleDetails {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1.2fr);
+  margin-top: 14px;
+  min-width: 0;
+}
+
+.vehicleDetails .vehicleFacts {
+  display: contents;
+}
+
+.vehicleFacts {
+  margin: 0;
+}
+
+.vehicleFactsBottom {
+  margin: 0;
+}
+
+.vehicleFacts > div {
+  align-content: center;
+  box-sizing: border-box;
+  display: grid;
+  gap: 1px;
+  height: auto;
+  min-width: 0;
+  padding: 4px 2px;
+  text-align: center;
+}
+
+.vehicleFacts dt {
+  color: #7a8190;
+  font-size: 0.54rem;
+  font-weight: 760;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.vehicleFacts dd {
+  color: #353a47;
+  font-size: 0.74rem;
+  font-weight: 720;
+  line-height: 1.25;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vehicleHero > .vehiclePlate {
+  display: block;
+  margin: 0 auto;
+}
+
+.manageButton {
+  align-items: center;
+  background: #eaf2ff;
+  border: 1px solid #d3e1f4;
+  border-radius: 11px;
+  color: #074793;
+  display: flex;
+  font-size: 0.88rem;
+  font-weight: 760;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 14px;
+  min-height: 46px;
+  padding: 10px 14px;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+  width: 100%;
+}
+
+.manageButton:hover {
+  background: #dceaff;
+  border-color: #bed2ec;
+}
+
+.manageButton:active {
+  transform: translateY(1px);
+}
+
+.manageButton:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.24);
+  outline-offset: 2px;
+}
+
+.maintenanceSection {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 18px 0 calc(150px + env(safe-area-inset-bottom));
+}
+
+.maintenanceHeading {
+  margin-bottom: 16px;
+}
+
+.maintenanceHeading h2 {
+  color: var(--app-ink);
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.maintenanceHeading p {
+  color: var(--app-muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin-top: 4px;
+}
+
+.viewControl {
+  margin-bottom: 24px;
+}
+
+.sectionHeading {
+  align-items: center;
+  color: var(--app-blue);
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.sectionHeading span,
+.alertEyebrow {
+  color: #737b8c;
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 760;
+  letter-spacing: 0.08em;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+}
+
+.sectionHeading h2 {
+  color: #242630;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.sectionHeadingActions {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 10px;
+}
+
+.pdfButton {
+  align-items: center;
+  background: #eef4ff;
+  border: 1px solid #dce8f8;
+  border-radius: 9px;
+  color: var(--app-blue);
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 760;
+  gap: 6px;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 11px;
+}
+
+.pdfButton:hover:not(:disabled) {
+  background: #dfeafb;
+}
+
+.pdfButton:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.22);
+  outline-offset: 2px;
+}
+
+.pdfButton:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.loadingIcon {
+  animation: spin 700ms linear infinite;
+  color: var(--app-blue);
+}
+
+@media (max-width: 420px) {
+  .sectionHeading {
+    align-items: flex-start;
+  }
+
+  .sectionHeadingActions > svg {
+    display: none;
+  }
+}
+
+.timeline {
+  display: grid;
+  gap: 24px;
+  padding-left: 45px;
+  position: relative;
+}
+
+.timeline::before {
+  background: #d9dce7;
+  bottom: 18px;
+  content: "";
+  left: 16px;
+  position: absolute;
+  top: 18px;
+  width: 2px;
+}
+
+.historyItem {
+  position: relative;
+}
+
+.timelineMarker {
+  align-items: center;
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(31, 43, 74, 0.08);
+  display: flex;
+  height: 34px;
+  justify-content: center;
+  left: -46px;
+  position: absolute;
+  top: 10px;
+  width: 34px;
+  z-index: 1;
+}
+
+.timelineMarker.done {
+  background: #d7f8e3;
+  color: #157347;
+}
+
+.timelineMarker.readonly {
+  background: #f0f1f6;
+  color: #9aa1af;
+}
+
+.historyCard {
+  --app-card-border: #e5e7f0;
+  --app-card-padding: 18px 19px;
+  --app-card-radius: 14px;
+  --app-card-shadow: 0 6px 18px rgba(34, 46, 78, 0.055);
+  display: grid;
+  gap: 12px;
+}
+
+.historyItemReadonly .historyCard {
+  opacity: 0.62;
+}
+
+.cardHeader {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.cardHeader h3 {
+  color: #262933;
+  font-size: 1.06rem;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+
+.badges {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.statusBadge,
+.readonlyBadge,
+.editLink {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.74rem;
+  font-weight: 780;
+  gap: 4px;
+  line-height: 1;
+  min-height: 25px;
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+.statusBadge.pending {
+  background: #ffe779;
+  color: #8a5c00;
+}
+
+.statusBadge.done {
+  background: #cdf8de;
+  color: #157347;
+}
+
+.statusBadge.overdue {
+  background: #ffdede;
+  color: #b60000;
+}
+
+.statusBadge.readonly {
+  background: #e9ebf3;
+  color: #737988;
+}
+
+.readonlyBadge {
+  background: #eceef5;
+  color: #767d8d;
+}
+
+.editLink {
+  background: #eef4ff;
+  color: #074793;
+}
+
+.itemMeta .editLink,
+.alertFooter .editLink {
+  margin-left: auto;
+}
+
+.editLink:hover {
+  background: #dfeafb;
+}
+
+.editLink:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.24);
+  outline-offset: 2px;
+}
+
+.itemMeta {
+  align-items: center;
+  justify-content: space-between;
+  color: #596172;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+  font-weight: 640;
+  gap: 16px;
+}
+
+.itemMeta span,
+.attachmentLink {
+  align-items: center;
+  display: inline-flex;
+  gap: 7px;
+}
+
+.paginationFooter {
+  align-items: center;
+  display: grid;
+  gap: 9px;
+  justify-items: center;
+  margin-top: 18px;
+}
+
+.paginationFooter p {
+  color: var(--app-danger, #b42318);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+.paginationFooter button {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #cbd5e3;
+  border-radius: 10px;
+  color: var(--app-blue);
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 750;
+  gap: 8px;
+  justify-content: center;
+  min-height: 42px;
+  padding: 9px 18px;
+}
+
+.paginationFooter button:hover:not(:disabled) {
+  background: var(--app-blue-soft);
+}
+
+.paginationFooter button:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.22);
+  outline-offset: 2px;
+}
+
+.paginationFooter button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.alertList {
+  display: grid;
+  gap: 14px;
+}
+
+.alertCard {
+  --app-card-border: #e5e7f0;
+  --app-card-padding: 18px 19px;
+  --app-card-radius: 14px;
+  --app-card-shadow: 0 6px 18px rgba(34, 46, 78, 0.055);
+  display: grid;
+  gap: 14px;
+}
+
+.alertDescription {
+  color: #596172;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.alertFooter {
+  align-items: center;
+  border-top: 1px solid #edf0f6;
+  color: #596172;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  font-weight: 680;
+  gap: 12px;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.alertFooter > span {
+  align-items: center;
+  display: inline-flex;
+  gap: 7px;
+}
+
+.alertQuickActions {
+  border-top: 1px solid #edf0f6;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-top: 12px;
+}
+
+.cancelAlertButton,
+.completeAlertButton {
+  align-items: center;
+  border-radius: 9px;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 760;
+  gap: 6px;
+  justify-content: center;
+  min-height: 38px;
+  min-width: 0;
+  padding: 8px 9px;
+  text-align: center;
+}
+
+.cancelAlertButton {
+  background: #fff0ef;
+  border: 1px solid #edc4bf;
+  color: #9c2b22;
+}
+
+.cancelAlertButton:hover {
+  background: #fbe2df;
+}
+
+.completeAlertButton {
+  background: #e9f7ef;
+  border: 1px solid #b9dfc8;
+  color: #176b3a;
+}
+
+.completeAlertButton:hover {
+  background: #dcf1e5;
+}
+
+.cancelAlertButton:focus-visible,
+.completeAlertButton:focus-visible {
+  outline: 3px solid rgba(7, 71, 147, 0.2);
+  outline-offset: 2px;
+}
+
+.cancelDialog {
+  background: #fff;
+  border: 1px solid #e2e6ef;
+  border-radius: 18px;
+  box-shadow: 0 28px 80px rgba(15, 33, 61, 0.24);
+  color: var(--app-ink);
+  margin: auto;
+  max-height: calc(100svh - 32px);
+  padding: 26px 22px 22px;
+  text-align: center;
+  width: min(430px, calc(100% - 28px));
+}
+
+.cancelDialog::backdrop {
+  backdrop-filter: blur(3px);
+  background: rgba(15, 33, 61, 0.48);
+}
+
+.cancelDialogClose {
+  align-items: center;
+  background: #f1f3f7;
+  border-radius: 999px;
+  color: #586172;
+  display: flex;
+  height: 36px;
+  justify-content: center;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  width: 36px;
+}
+
+.cancelDialogClose:hover:not(:disabled) {
+  background: #e7eaf0;
+}
+
+.cancelDialogIcon {
+  align-items: center;
+  background: #fff0ef;
+  border-radius: 14px;
+  color: var(--app-danger);
+  display: flex;
+  height: 52px;
+  justify-content: center;
+  margin: 0 auto 14px;
+  width: 52px;
+}
+
+.cancelDialog h2 {
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.cancelDialogDescription {
+  color: var(--app-muted);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  margin: 9px auto 20px;
+  max-width: 340px;
+}
+
+.cancelDialogActions {
+  display: grid;
+  gap: 10px;
+}
+
+.inlineEmptyState {
+  align-items: center;
+  background: var(--app-surface);
+  border: 1px dashed #cbd3e4;
+  border-radius: 14px;
+  color: var(--app-blue);
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.inlineEmptyState h3 {
+  color: #2a2d36;
+  font-size: 1rem;
+}
+
+.inlineEmptyState p {
+  color: var(--app-muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.attachmentLink {
+  border-top: 1px solid #edf0f6;
+  color: #074793;
+  font-size: 0.84rem;
+  font-weight: 760;
+  padding-top: 12px;
+}
+
+.addMaintenanceButton {
+  --app-floating-action-size: 58px;
+}
+
+.draftBadge {
+  align-items: center;
+  background: var(--app-success);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 3px 9px rgba(18, 102, 59, 0.24);
+  color: #fff;
+  display: flex;
+  height: 23px;
+  justify-content: center;
+  position: absolute;
+  right: -3px;
+  top: -4px;
+  width: 23px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 760px) {
+  .vehicleHero h2 {
+    font-size: 1.65rem;
+  }
+
+  .brandLogo {
+    --vehicle-brand-logo-size: 104px;
+  }
+
+  .vehicleFacts dt {
+    font-size: 0.6rem;
+  }
+
+  .vehicleFacts dd {
+    font-size: 0.82rem;
+  }
+
+  .cancelDialogActions {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadingIcon {
+    animation: none;
+  }
+}
+
+@media (min-width: 900px) {
+  .vehicleLayout {
+    align-items: start;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: minmax(0, 1fr);
+    margin: 28px auto 0;
+    max-width: 1160px;
+  }
+
+  .vehicleHero {
+    --vehicle-detail-height: 38px;
+    align-items: center;
+    display: grid;
+    gap: 18px;
+    grid-template-columns:
+      auto
+      minmax(420px, 1fr)
+      minmax(150px, 180px);
+    margin: 0;
+    max-width: none;
+    min-width: 0;
+    padding: 22px;
+    position: static;
+    width: 100%;
+  }
+
+  .vehicleHero.motorcycleVehicle {
+    --vehicle-detail-height: 57px;
+  }
+
+  .vehicleIdentity {
+    display: flex;
+    gap: 16px;
+    grid-column: 1 / 3;
+    justify-content: flex-start;
+    justify-items: initial;
+    margin: 0 0 2px;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .vehicleIdentityCopy {
+    justify-items: start;
+  }
+
+  .vehicleHero h2 {
+    overflow-wrap: anywhere;
+  }
+
+  .vehicleDetails {
+    align-self: stretch;
+    gap: 10px;
+    grid-column: 1 / 3;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    min-width: 0;
+  }
+
+  .vehicleFacts > div {
+    height: var(--vehicle-detail-height);
+    min-height: var(--vehicle-detail-height);
+  }
+
+  .vehicleFacts dt {
+    font-size: 0.62rem;
+  }
+
+  .vehicleFacts dd {
+    font-size: 0.88rem;
+  }
+
+  .vehicleFactsBottom {
+    margin: 0;
+    min-width: 0;
+  }
+
+  .vehicleHero > .vehiclePlate {
+    align-self: center;
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    margin: 0;
+  }
+
+  .manageButton {
+    font-size: 0.82rem;
+    height: var(--vehicle-detail-height);
+    margin: 0;
+    min-height: var(--vehicle-detail-height);
+    min-width: 0;
+    padding-inline: 10px;
+  }
+
+  .maintenanceSection {
+    margin: 0;
+    max-width: none;
+    min-width: 0;
+    padding: 0 0 110px;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1200px) {
+
+  .viewControl {
+    margin-bottom: 30px;
+    max-width: 460px;
+  }
+
+  .alertList {
+    align-items: start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cardHeader {
+    flex-wrap: wrap;
+  }
+
+  .cardHeader h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .historyCard,
+  .alertCard {
+    --app-card-padding: 22px;
+    min-width: 0;
+  }
+}
