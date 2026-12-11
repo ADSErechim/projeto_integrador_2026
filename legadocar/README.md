@@ -8,9 +8,9 @@ Projeto Integrador III apresentado ao Curso Superior de Tecnologia em Análise e
 O **LegadoCar** é um MVP desenvolvido para proprietários particulares centralizarem registros de manutenção veicular, armazenarem comprovantes digitais e realizarem a transferência íntegra do histórico do automóvel entre proprietários, reduzindo a assimetria informacional em processos de compra e venda.
 
 ## Integrantes
-- **André Marcos Scopel**
-- **Jonathan Rossetto de Fraga**
-- **William Alves**
+- [**André Marcos Scopel**](https://github.com/Andrescopel)
+- [**Jonathan Rossetto de Fraga**](https://github.com/JonathanRFraga1)
+- [**William Alves**](https://github.com/williamwa7)
 
 **Orientador:** Prof. Me. Gabriel Paniz Patzer
 
@@ -19,10 +19,10 @@ O projeto foi desenvolvido de forma distribuída na organização [ADS-PI3-2026]
 
 | Pasta | Repositório Original | Stack / Ferramentas | Responsabilidade |
 | :--- | :--- | :--- | :--- |
-| `./PI3-API` | [PI3-API](https://github.com/ADS-PI3-2026/PI3-API) | Laravel (PHP 8.5), MySQL, Cloudflare R2, Resend | API RESTful, regras de negócio, filas/agendador e persistência |
-| `./PI3-Front` | [PI3-Front](https://github.com/ADS-PI3-2026/PI3-Front) | Next.js (React), PWA | Interface *mobile-first* do proprietário e painel administrativo (Backoffice) |
-| `./PI3-Docker` | [PI3-Docker](https://github.com/ADS-PI3-2026/PI3-Docker) | Docker, Docker Compose | Orquestração e reprodutibilidade do ambiente local |
-| `./PI3-DIAGRAMAS` | [PI3-DIAGRAMAS](https://github.com/ADS-PI3-2026/PI3-DIAGRAMAS) | UML, Mermaid, dbdiagram.io | Casos de Uso, Classes, Sequência, Estados e DER |
+| [`./PI3-API`](./PI3-API) | [PI3-API](https://github.com/ADS-PI3-2026/PI3-API) | Laravel (PHP 8.5), MySQL, Cloudflare R2, Resend | API RESTful, regras de negócio, filas/agendador e persistência |
+| [`./PI3-Front`](./PI3-Front) | [PI3-Front](https://github.com/ADS-PI3-2026/PI3-Front) | Next.js (React), PWA | Interface *mobile-first* do proprietário e painel administrativo (Backoffice) |
+| [`./PI3-Docker`](./PI3-Docker) | [PI3-Docker](https://github.com/ADS-PI3-2026/PI3-Docker) | Docker, Docker Compose | Orquestração e reprodutibilidade do ambiente local |
+| [`./PI3-DIAGRAMAS`](./PI3-DIAGRAMAS) | [PI3-DIAGRAMAS](https://github.com/ADS-PI3-2026/PI3-DIAGRAMAS) | UML, Mermaid, dbdiagram.io | Casos de Uso, Classes, Sequência, Estados e DER |
 
 > O histórico completo de commits, issues e pull requests pode ser consultado nos repositórios originais da organização.
 
@@ -35,7 +35,7 @@ O projeto foi desenvolvido de forma distribuída na organização [ADS-PI3-2026]
 - **Relatórios e Offline Parcial:** Exportação do dossiê completo em PDF e preservação local de rascunhos de formulários na PWA.
 
 ## Infraestrutura de Produção
-- **Front-end (PWA):** Vercel (`legadocar.com.br`)
+- **Front-end (PWA):** Vercel ([`legadocar.com.br`](https://legadocar.com.br))
 - **Back-end (API, Worker, Scheduler e MySQL):** Railway (`api.legadocar.com.br`)
 - **Storage e Mensageria:** Cloudflare R2 e Resend
 
